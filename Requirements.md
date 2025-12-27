@@ -1,5 +1,4 @@
 This report outlines the architectural design and agile requirements for an IoT-Based Smart Home System. The project aims to provide a secure, efficient, and user-friendly environment by integrating environmental monitoring, automated resource management, and AI-supported security features. 
-Before detailing the specific user stories, the high-level interaction between the system and external entities is illustrated below. 
 # 4.1. Agile Development Methodology and User Profiles
 ## 4.1.1. User Personas and Stakeholder Analysis 
 Key user profiles (personas) that will guide the system's architectural decisions have been defined in line with the project goals:
